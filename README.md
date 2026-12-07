@@ -1,41 +1,13 @@
-### Hi there 👋
+### Building AI for LatAm's physical economy: ports, oceans and logistics.
 
-I am Oscar. A pleaseure to greet you.
+Most AI is built for screens. I build it for docks, boats and supply chains: messy data, legacy systems, field hardware and operators who need it to work on Monday morning.
 
-- 🌱 I’m currently learning more about Deep Learning, computer vision and web dev.
-- :house_with_garden: Based at our lovely :peru:.
-- 👯 I’m looking for collaborating on AI and computer vision projects with real-world applications.
-- 🤔 I’m looking for helping to :earth_americas: and the ocean with technology.
-- 💬 Talk to me about AI, life, movies, or simple crazy innovative ideas.
-- 📫 Find me on [![LinkedIn][1.2]][1], or on *oscar.castro [at] utec [dot] edu [dot] pe*.
-- ⚡ Fun fact: I'm a really good dancer and chef.
+- 🏗️ **Ports & logistics:** AI Lead at a national port infrastructure group expanding across Latin America. Enterprise AI in production on Azure: compliance platform, board-grade reporting pipelines (Python computes, LLMs write), operations automation and AI governance.
+- 🌊 **Founder & CEO, Blume:** ocean intelligence for Peruvian fisheries, fusing Earth Engine satellite data, a LoRa sensor network and YOLO on drone imagery. [`blume-ocean-platform`](https://github.com/Raxcsu/blume-ocean-platform) · [`remote_stations`](https://github.com/Raxcsu/remote_stations)
+- 👁️ **Production ML:** pose-guided shoe detection in race video on GPU in AWS ([`shoe_detection_on_pose_roi`](https://github.com/Raxcsu/shoe_detection_on_pose_roi)), scientific pipelines for a Canadian university, Head of AI/ML at [Wilson Labs](https://github.com/Raxcsu/wilson-labs).
 
-![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=Python&logoColor=white&color=004263)
-![](https://img.shields.io/badge/Code-C++-informational?style=flat&logo=C++&logoColor=white&color=004263)
-![](https://img.shields.io/badge/Code-Matlab-informational?style=flat&logo=Matlab&logoColor=white&color=004263)
+**Stack:** Python · PyTorch · YOLO · FastAPI · React · Azure · GCP · AWS · LLMs & agents · LoRa/IoT
 
-<!-- <a href="https://github.com/Raxcsu/Raxcsu">
-  <img align="center" img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raxcsu&layout=compact&hide=java,html&title_color=004263&text_color=6A6A6A&icon_color=0092c3&bg_color=ffffff" />
-</a> -->
-<!-- <a href="https://github.com/Raxcsu/Raxcsu">
-  <img align="center" img height="160em" src="https://github-readme-stats.vercel.app/api?username=Raxcsu&show_icons=true&hide=stars&layout=compact&line_height=27&count_private=true&title_color=004263&text_color=6A6A6A&icon_color=0092c3&bg_color=ffffff" alt="Samir's GitHub Stats" />
-</a> -->
+**Background:** Mechatronics Engineer (UTEC) · MIT IDSS MicroMasters · START Fellow (Univ. of St. Gallen) · publications in IEEE & Springer
 
-[1.2]: https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/linkedin-3-16.png (LinkedIn icon without padding)
-
-[1]: https://www.linkedin.com/in/oscar-castro-ml/
-
-<!--
-**Raxcsu/Raxcsu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on exploration robotics based on reinforcement learning and safe reinforcement learning at CMU.
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-
--->
+🔗 [raxcsu.github.io](https://raxcsu.github.io) · [LinkedIn](https://www.linkedin.com/in/oscar-castro-ml)
